@@ -162,6 +162,9 @@ class Config:
     spotify_device_name: str = ""
     spotify_did: str = ""
     spotify_api_key: str = ""
+    # Spotify 代理：Soloist 二进制下载与进程联网播放都走该代理
+    # (支持 http/https/socks5/socks5h, 未写协议按 http:// 补齐)；空串=直连
+    spotify_proxy: str = ""
     speakers: dict = field(default_factory=dict)
 
     # 保存配置的线程锁（类级别共享）

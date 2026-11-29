@@ -97,7 +97,13 @@ class SettingsPayload(BaseModel):
     spotify_device_name: str | None = None
     spotify_did: str | None = None
     spotify_api_key: str | None = None
+    spotify_proxy: str | None = None
     speakers: dict[str, SpeakerSettingPayload] | None = None
+
+
+class SpotifyProxyTestPayload(BaseModel):
+    """测试 Spotify 代理连通性: proxy=None 用已保存配置; 空串=测试直连"""
+    proxy: str | None = None
 
 
 # ---- 音箱 ----
